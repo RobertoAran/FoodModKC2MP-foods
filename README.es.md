@@ -28,16 +28,18 @@ Este módulo **solo define los objetos**. Cocinarlos es cosa del sistema de coci
 
 ## Versiones Banquet
 
-La cocina del servidor ya tiene una casilla **"Master"** que da *Plato (mastercooked)*. La casilla **"Banquet"** funciona igual, en la cocina y en el brewery, y se pueden marcar las dos a la vez:
+La cocina del servidor ya tiene una casilla **"Master"** que da *Plato (mastercooked)*. La casilla **"Banquet"** funciona igual. En la cocina se pueden marcar las dos a la vez:
 
-| Casillas | Objeto |
+| Casillas (cocina) | Objeto |
 |---|---|
-| — | Wine |
-| Master | Wine (mastercooked) |
-| Banquet | Wine (Banquet) |
-| Master + Banquet | Wine (mastercooked) (Banquet) |
+| — | Roast Chicken |
+| Master | Roast Chicken (mastercooked) |
+| Banquet | Roast Chicken (Banquet) |
+| Master + Banquet | Roast Chicken (mastercooked) (Banquet) |
 
-Para cada plato o bebida permitido en banquetes, este módulo **genera** su versión Banquet (y la versión Banquet de su variante mastercooked) al arrancar el servidor. Nadie tiene que crearlas a mano.
+En el **brewery** solo existe **Banquet**, porque las bebidas no pueden ser mastercooked: *Wine* → *Wine (Banquet)*.
+
+Para cada plato o bebida permitido en banquetes, este módulo **genera** su versión Banquet (y, en los platos, también la versión Banquet de su variante mastercooked) al arrancar el servidor. Nadie tiene que crearlas a mano.
 
 *Qué platos y bebidas se permiten está por decidir.*
 

@@ -28,16 +28,18 @@ This module **only defines the items**. Cooking them belongs to the server's coo
 
 ## Banquet versions
 
-The server's kitchen already has a **"Master"** checkbox that produces *Dish (mastercooked)*. The **"Banquet"** checkbox works the same way, in the kitchen and in the brewery, and both can be ticked together:
+The server's kitchen already has a **"Master"** checkbox that produces *Dish (mastercooked)*. The **"Banquet"** checkbox works the same way. In the kitchen both can be ticked together:
 
-| Checkboxes | Item |
+| Checkboxes (kitchen) | Item |
 |---|---|
-| — | Wine |
-| Master | Wine (mastercooked) |
-| Banquet | Wine (Banquet) |
-| Master + Banquet | Wine (mastercooked) (Banquet) |
+| — | Roast Chicken |
+| Master | Roast Chicken (mastercooked) |
+| Banquet | Roast Chicken (Banquet) |
+| Master + Banquet | Roast Chicken (mastercooked) (Banquet) |
 
-For every dish or drink allowed at banquets, this module **generates** its Banquet version (and the Banquet version of its mastercooked variant) when the server starts. Nobody has to create them by hand.
+The **brewery** only has **Banquet**, because drinks cannot be mastercooked: *Wine* → *Wine (Banquet)*.
+
+For every dish or drink allowed at banquets, this module **generates** its Banquet version (and, for dishes, also the Banquet version of its mastercooked variant) when the server starts. Nobody has to create them by hand.
 
 *Which dishes and drinks are allowed is still to be decided.*
 
